@@ -15,6 +15,12 @@
 - 📄 I’m currently looking for job opportunities in tech, this is my<a href="https://drive.google.com/file/d/1wrkNJIaqazAbH-X-aw4jrbGRL1RIW-0Z/view?usp=sharing" target="blank"> Resume</a>
 ---
 
+### Featured Project
+
+- 🦀 **[Govee H6178 Music Sync](https://github.com/deep00987/govee-music-sync)** — Native Rust Windows 10/11 desktop app for Govee H6178 (`H61780A1`) USB Bluetooth LED strips. Features real-time WASAPI loopback rhythm sync (16-band Mel filterbank, MilkDrop relative bands, pre-drop dips & drop slams), automatic Bluetooth headphone switching, minimalist Normal/Music modes, and a plug & play installer. ([Latest Release](https://github.com/deep00987/govee-music-sync/releases/latest))
+
+---
+
 ### Languages I use
 
 ![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=flat&logo=javascript)
@@ -24,6 +30,7 @@
 ![React](https://img.shields.io/badge/-React-222222?style=flat&logo=React&logoColor=61DAFB)
 ![C](https://img.shields.io/badge/-C-000000?style=flat&logo=c)
 ![C++](https://img.shields.io/badge/-C++-000000?style=flat&logo=c%2B%2B)
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat&logo=rust)
 ![SQL](https://img.shields.io/badge/-SQL-000000?style=flat&logo=postgresql)
 
 
@@ -60,5 +67,5 @@
 
 
 
-Last edited on: 25/09/2023
+Last edited on: 29/12/2026
 
