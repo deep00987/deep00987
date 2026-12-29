@@ -17,7 +17,7 @@
 
 ### Featured Project
 
-- 🦀 **[Govee H6178 Music Sync](https://github.com/deep00987/govee-music-sync)** — Native Rust Windows 10/11 desktop app for Govee H6178 (`H61780A1`) USB Bluetooth LED strips. Features real-time WASAPI loopback rhythm sync (16-band Mel filterbank, MilkDrop relative bands, pre-drop dips & drop slams), automatic Bluetooth headphone switching, minimalist Normal/Music modes, and a plug & play installer. ([Latest Release](https://github.com/deep00987/govee-music-sync/releases/latest))
+- 🦀 **[Music Sync for Govee H6178 (Unofficial)](https://github.com/deep00987/govee-music-sync)** — Unofficial, non-commercial hobby desktop app (native Rust, Windows 10/11) for Govee H6178 (`H61780A1`) USB Bluetooth LED strips. Not affiliated with Govee. Features real-time WASAPI loopback rhythm sync (16-band Mel filterbank, MilkDrop relative bands, pre-drop dips & drop slams), automatic Bluetooth headphone switching, minimalist Normal/Music modes, and a plug & play installer. ([Latest Release](https://github.com/deep00987/govee-music-sync/releases/latest))
 
 ---
 
